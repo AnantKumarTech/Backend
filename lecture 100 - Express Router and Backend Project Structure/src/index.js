@@ -1,7 +1,9 @@
 import express from "express"
 import router from "./routes/index.js";
+import dotenv from ".dotenv";
 
-
+dotenv.config();
+console.log(process.env);
 
 const app=express();
 // route mounting
